@@ -18,13 +18,9 @@ O foco desta sprint é inicar a documentação do projeto, definição de escopo
 
 ---------
 
-### 4. Pareamento
 
 
-
----------
-
-### 5. Sprint Backlog
+### 4. Sprint Backlog
 
 A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/ifpipicos/projeto-empty-coffee-cups/milestone/1).
 
@@ -37,7 +33,7 @@ _Observação_:
 
 ---------
 
-### 6. Pontuação da sprint
+### 5. Pontuação da sprint
 
 * __Pontos de dívida técnica__:   pontos
 * __Pontos adicionados__:   pontos
