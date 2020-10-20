@@ -13,7 +13,7 @@ O foco desta sprint é inicar a documentação do projeto, definição de escopo
 ### 3. Tamanho da sprint
 
 * __Data de início__: 16/10
-* __Data de término__: 08/10
+* __Data de término__: 23/10
 * __Duração__: 8 dias
 
 ---------
