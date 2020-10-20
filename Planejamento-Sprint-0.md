@@ -37,7 +37,7 @@ _Observação_:
 
 ### 5. Pontuação da sprint
 
-* __Pontos de dívida técnica__:   pontos
-* __Pontos adicionados__:   pontos
-* __Pontos planejados__:   pontos
-* __Pontuação total__:   pontos
+* __Pontos de dívida técnica__:   sem pontuação
+* __Pontos adicionados__:   sem pontuação
+* __Pontos planejados__:   sem pontuação
+* __Pontuação total__:   sem pontuação
