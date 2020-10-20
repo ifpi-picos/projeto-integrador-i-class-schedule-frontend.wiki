@@ -5,7 +5,7 @@ O foco desta sprint é inicar a documentação do projeto, definição de escopo
 
 ### 2. Papéis
 
-* __Product Owner__: 
+* __Product Owner__: José Ferreira Júnior
 * __Scrum Master__: Michel Fonseca
 
 ---------
@@ -26,9 +26,11 @@ A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com
 
 _Observação_: 
 
-* __Histórias Técnicas__
+* __Criar visão geral do produto__
 
-  * [__[TUS01]__  ]()
+* __Criar cronograma de desenvolvimento__
+
+* __Criar prototipagen__
   
 
 ---------
