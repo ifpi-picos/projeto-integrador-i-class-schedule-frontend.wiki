@@ -1,6 +1,6 @@
  ## Visão geral do produto
     
-    1.  > **Perspectiva do Produto**
+**Perspectiva do Produto**
 
 O produto inicialmente tem como objetivo, facilitar o processo de
 cadastro de professores, disciplinas e carga horária do instituto
