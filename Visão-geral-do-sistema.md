@@ -1,4 +1,4 @@
- *Visão geral do produto**
+ ## Visão geral do produto
     
     1.  > **Perspectiva do Produto**
 
@@ -12,7 +12,7 @@ Em um futuro próximo receberá mais funcionalidades a fim de acelerar
 todo o processo descrito acima, que, segundo o diretor de ensino do
 IFPI-Picos “leva cerca de uma semana para preencher tudo”.
 
-*Funcionalidades do Produto**
+## Funcionalidades do Produto
 
 Uma breve descrição de alguns serviços do nosso produto:
 
@@ -30,7 +30,7 @@ Uma breve descrição de alguns serviços do nosso produto:
 
 <!-- end list -->
 
-*Licenciamento**
+## Licenciamento
 
 Todo o software estará no servidor e será de propriedade do IFPI
 Campus-Picos.
