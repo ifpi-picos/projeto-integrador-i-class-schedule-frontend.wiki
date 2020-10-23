@@ -30,7 +30,7 @@ _Observação_:
 
 * __Criar cronograma de desenvolvimento__
 
-* __Criar prototipagen__
+
   
 
 ---------
