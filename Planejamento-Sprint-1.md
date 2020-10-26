@@ -2,8 +2,8 @@
 
 Essa sprint tem como foco:
 
-* Fazer aplicação para manter os professores
-* Fazer aplicação para manter as turmas
+* Implementar a funcionalidade de manter os professores
+* Implementar a funcionalidade de manter as turmas
 
 
 ---
