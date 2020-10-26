@@ -1,5 +1,5 @@
 # Visão geral do sistema
-O produto inicialmente tem como objetivo, facilitar o processo de cadastro de professores, disciplinas e carga horária do instituto federal campus picos(IFPI). Além disso, o mesmo possibilitara a gestão e distribuição de aulas e horários de cada professor. Tudo isso agregado em um sistema bonito, descomplicado e rápido.
+O produto inicialmente tem como objetivo, facilitar o processo de Manter rofessores, disciplinas e carga horária do instituto federal campus picos(IFPI). Além disso, o mesmo possibilitara a gestão e distribuição de aulas e horários de cada professor. Tudo isso agregado em um sistema bonito, descomplicado e rápido.
 
 Em um futuro próximo receberá mais funcionalidades a fim de acelerar todo o processo descrito acima, que, segundo o diretor de ensino do IFPI-Picos “leva cerca de uma semana para preencher tudo”.
 
@@ -7,17 +7,17 @@ Em um futuro próximo receberá mais funcionalidades a fim de acelerar todo o pr
 
 Uma breve descrição de alguns serviços do nosso produto:
 
-1.  > Cadastro dos professores
+1.  > Manter professores
 
-2.  > Cadastro dos turnos e horários de funcionamentos das aulas
+2.  > Manter turnos e horários de funcionamentos das aulas
 
 3.  > Formulário de disponibilidade de horários dos professores
 
-4.  > Cadastro das salas de aulas
+4.  > Manter salas de aulas
 
-5.  > Cadastro das disciplinas
+5.  > Manter disciplinas
 
-6.  > Cadastro das turmas
+6.  > Manter turmas
 
 7.  > Geração de Ficha do professor 
 
