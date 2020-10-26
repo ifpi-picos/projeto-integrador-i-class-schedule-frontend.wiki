@@ -2,8 +2,8 @@
 
 Essa sprint tem como foco:
 
-* Fazer aplicação manter os professores
-* Fazer aplicação manter as turmas
+* Fazer aplicação para manter os professores
+* Fazer aplicação para manter as turmas
 
 
 ---
