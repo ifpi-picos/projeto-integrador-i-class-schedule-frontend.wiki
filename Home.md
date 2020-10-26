@@ -19,6 +19,8 @@ Uma breve descrição de alguns serviços do nosso produto:
 
 6.  > Cadastro das turmas
 
+7.  > Geração de Ficha do professor 
+
 <!-- end list -->
 
 ## Licenciamento
