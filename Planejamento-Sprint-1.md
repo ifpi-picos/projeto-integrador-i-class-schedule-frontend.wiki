@@ -25,7 +25,7 @@ Essa sprint tem como foco:
 
 ### 4. Sprint Backlog
 
-A _milestone_ correspondente a esta sprint se encontra [aqui]().
+A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/ifpipicos/projeto-empty-coffee-cups/milestone/2).
 
 _Observação_:
 
