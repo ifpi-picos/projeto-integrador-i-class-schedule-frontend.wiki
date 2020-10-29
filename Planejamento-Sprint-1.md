@@ -3,7 +3,7 @@
 Essa sprint tem como foco:
 
 * Implementar a funcionalidade de manter os professores
-* Implementar a funcionalidade de manter as turmas
+
 
 
 ---
