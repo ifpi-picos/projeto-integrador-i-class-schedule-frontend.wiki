@@ -29,9 +29,9 @@ A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com
 
 _Observação_:
 
-- ****
+- **Limpar template**
 
-- ****
+- **Implementar cadastro de usuário**
 
 ---
 
