@@ -41,7 +41,7 @@ projeto para prestar tal serviço.
 | :-----: | :----: | :----: |
 | Michel Araújo Fonseca | michelfonseca.nic123@gmail.com | [MichelFonseca1024](https://github.com/MichelFonseca1024) |
 | Fernando Loiola | fernandoloiola03@gmail.com | [Fernando](https://github.com/AckermanFernando) |
-| Romulo Sousa Carvalho | matheussbernardo@gmail.com | [romulosous](http://github.com/romulosous) |
+| Romulo Sousa Carvalho | romulocarvalho081@gmail.com | [romulosous](http://github.com/romulosous) |
 | Kemily Santos | kemilysantos779@gmail.com | [Kemily Santos](https://github.com/kemilysantos) |
 
 
