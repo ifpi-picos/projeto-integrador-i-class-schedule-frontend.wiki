@@ -29,15 +29,10 @@ A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com
 
 _Observação_:
 
-- **Limpar template**
+- **Limpar e organizar template**
 
-- **Implementar cadastro de usuário**
+- **Implementar inserção, remoção, edição e remoção dos dados dos professores**
 
 ---
 
-### 5. Pontuação da sprint
 
-- **Pontos de dívida técnica**: sem pontuação
-- **Pontos adicionados**: sem pontuação
-- **Pontos planejados**: sem pontuação
-- **Pontuação total**: sem pontuação
