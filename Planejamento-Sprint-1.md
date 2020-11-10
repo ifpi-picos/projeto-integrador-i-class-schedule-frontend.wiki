@@ -18,8 +18,8 @@ Essa sprint tem como foco:
 ### 3. Tamanho da sprint
 
 - **Data de início**: 23/10
-- **Data de término**: 30/10
-- **Duração**: 8 dias
+- **Data de término**: 06/11
+- **Duração**: 15 dias
 
 ---
 
