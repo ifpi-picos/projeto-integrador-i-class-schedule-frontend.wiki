@@ -2,9 +2,7 @@
 
 Essa sprint tem como foco:
 
-Nesta Sprint vamos alterar partes da documentação,
-corrigir bugs do sistema, alterar banco de dados,
-criar gestão de salas de aula e fazer alguns ajustes no layout.
+Nesta sprint vamos criar gestão de coordenações, criar gestão de turnos e criar gestão de disciplinas.
 
 ---
 
@@ -25,15 +23,14 @@ criar gestão de salas de aula e fazer alguns ajustes no layout.
 
 ### 4. Sprint Backlog
 
-A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/ifpipicos/projeto-empty-coffee-cups/milestone/4).
+A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/ifpipicos/projeto-empty-coffee-cups/milestone/5).
 
 _Observação_: as terefas devem ser marcadas como fazendo ou entregue em [Projects](https://github.com/ifpipicos/projeto-empty-coffee-cups/projects/1).
 
-- ****
-- ****
-- **Criar gestão de**
-- **Criar gestão de disciplinas**
-- ****
-- ****
+
+- **Criar gestão de coordenações**
+- **Criar gestão de horário de funcionamento das aulas;**
+- **Criar gestão de disciplinas;**
+
 
 ---
