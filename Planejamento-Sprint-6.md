@@ -32,7 +32,7 @@ A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com
 _Observação_: as terefas devem ser marcadas como fazendo ou entregue em [Projects](https://github.com/ifpipicos/projeto-empty-coffee-cups/projects/1).
 
 - **Criar gestão de cursos**
-- **Mudar compponentes**
-- ***
+- **Mudar componentes**
+- **Fazer relacionamento**
 
 ---
