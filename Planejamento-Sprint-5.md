@@ -29,10 +29,8 @@ A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com
 
 _Observação_: as terefas devem ser marcadas como fazendo ou entregue em [Projects](https://github.com/ifpipicos/projeto-empty-coffee-cups/projects/1).
 
-
 - **Criar seleção de disponibilidade dos professores**
 - **Criar Login**
 - **Alterar componentes da tabela**
-
 
 ---
