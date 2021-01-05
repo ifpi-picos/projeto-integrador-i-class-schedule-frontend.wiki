@@ -24,7 +24,7 @@ Ajustar alguns componentes
 
 ### 4. Sprint Backlog
 
-A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/ifpipicos/projeto-empty-coffee-cups/milestone/8).
+A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/ifpipicos/projeto-empty-coffee-cups/milestone/9).
 
 _Observação_: as terefas devem ser marcadas como fazendo ou entregue em [Projects](https://github.com/ifpipicos/projeto-empty-coffee-cups/projects/1).
 
