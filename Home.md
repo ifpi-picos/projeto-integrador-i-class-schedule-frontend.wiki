@@ -1,5 +1,7 @@
 # Visão geral do sistema
-O produto inicialmente tem como objetivo, facilitar o processo de Manter rofessores, disciplinas e carga horária do instituto federal campus picos(IFPI). Além disso, o mesmo possibilitara a gestão e distribuição de aulas e horários de cada professor. Tudo isso agregado em um sistema bonito, descomplicado e rápido.
+Sistema de gerenciamento de turmas, horários e distribuição de professores do Instituto Federal do Piauí (IFPI - Campus Picos. Tudo isso agregado em um sistema responsivo, descomplicado e rápido.
+
+O sistema está sendo desenvolvidos por alunos do curso de Tecnologia em Análise e Desenvolvimento de Sistemas (ADS) do IFPI Campus Picos.
 
 Em um futuro próximo receberá mais funcionalidades a fim de acelerar todo o processo descrito acima, que, segundo o diretor de ensino do IFPI-Picos “leva cerca de uma semana para preencher tudo”.
 
