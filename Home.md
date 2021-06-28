@@ -45,6 +45,8 @@ projeto para prestar tal serviço.
 | Fernando Loiola | fernandoloiola03@gmail.com | [Fernando](https://github.com/AckermanFernando) |
 | Romulo Sousa Carvalho | romulocarvalho081@gmail.com | [romulosous](http://github.com/romulosous) |
 | Kemily Santos | kemilysantos779@gmail.com | [Kemily Santos](https://github.com/kemilysantos) |
+| Edivan Santos | edivansantos1478@gmail.com | [Edivan Santos](https://github.com/Edivansanto5) |
+
 
 
 ## Equipe de Gerenciamento
