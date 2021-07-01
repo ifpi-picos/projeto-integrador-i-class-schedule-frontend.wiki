@@ -48,6 +48,8 @@ projeto para prestar tal serviço.
 | Edivan Santos | edivansantos1478@gmail.com | [Edivan Santos](https://github.com/Edivansanto5) |
 | Mateus Marinheiro | mateusmarinheiro89@gmail.com | [Mateus Marinheiro](https://github.com/M4rinh3iro) |
 | João Araújo | j.henr@outlook.com | [João Araújo](https://github.com/JoaoHAraujo) |
+| Lucas Matos | lucassousa.d.m251@gmail.com |
+[ Lucas Mattos]
 
 
 
