@@ -44,9 +44,6 @@ projeto para prestar tal serviço.
 | Michel Araújo Fonseca | michelfonseca.nic123@gmail.com | [MichelFonseca1024](https://github.com/MichelFonseca1024) |
 | Fernando Loiola | fernandoloiola03@gmail.com | [Fernando](https://github.com/AckermanFernando) |
 | Romulo Sousa Carvalho | romulocarvalho081@gmail.com | [romulosous](http://github.com/romulosous) |
-| Kemily Santos | kemilysantos779@gmail.com | [Kemily Santos](https://github.com/kemilysantos) |
-| Edivan Santos | edivansantos1478@gmail.com | [Edivan Santos](https://github.com/Edivansanto5) |
-| Mateus Marinheiro | mateusmarinheiro89@gmail.com | [Mateus Marinheiro](https://github.com/M4rinh3iro) |
 | João Araújo | j.henr@outlook.com | [João Araújo](https://github.com/JoaoHAraujo) |
 | Lucas Matos | lucassousa.d.m251@gmail.com |
 
